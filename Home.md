@@ -10,3 +10,9 @@ Study material
 
 * https://cloud.google.com/secret-manager/docs/samples/secretmanager-get-secret
 * https://cloud.google.com/docs/authentication/provide-credentials-adc#local-dev
+
+## See GCP function log
+
+```
+./gcloud functions logs read my_pension_token_rotation
+```
